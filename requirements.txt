@@ -1,7 +1,7 @@
 langchain-core==0.3.81
 langchain-openai==0.3.28
 langchain-community==0.3.27
-unstructured==0.18.11
+unstructured==0.18.18
 langchain-chroma==0.2.5
 langchain-text-splitters==0.3.9
 pydantic==2.11.9
